@@ -54,6 +54,20 @@ STMSMountainBikeTeam/
     └── main.js             # Navigation, forms, animations
 ```
 
+## Cinematic Theme
+
+The public pages use a dark, cinematic "desert dusk" look, layered on top of the original styles:
+
+| File | Purpose |
+|---|---|
+| `css/cinematic.css` | Dark theme, film grain, vignette, hero, scroll effects. Everything is scoped to `body.cine`. |
+| `js/cinematic.js` | Letterbox open, parallax, embers, scroll-reveals, count-up numbers. No dependencies. |
+
+- **Turn it off for a page:** remove `class="cine"` from that page's `<body>`.
+- **Admin pages** deliberately keep the plain light theme (easier to read data tables).
+- All art is inline SVG/CSS/canvas, so it respects the site's strict Content-Security-Policy (no external fonts or images).
+- Users who enable "reduce motion" in their OS get a static version.
+
 ## Race Results
 
 PDF race result documents are stored in the `/raceresults/` directory and linked directly from the site. Add new PDFs there to make them available to riders and families.
